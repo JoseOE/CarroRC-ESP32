@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Arduino
+build/
+*.bin
+
+# Sistema
+.DS_Store
+Thumbs.db
